@@ -8,6 +8,7 @@ Updatable encryption lets a server move stored files to a new key using a short 
 
 ## Files
 
+- `PUE Report.pdf`: our written report
 - `pue_demo.py`: a small Python version of the paper's two schemes, PUE-One and PUE-List
 - `PUE Boards.excalidraw`: 11 boards explaining the problem, the security games, the scheme and the proofs
 
