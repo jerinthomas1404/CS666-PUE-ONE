@@ -34,4 +34,4 @@ Download `PUE Boards.excalidraw` and open it at [excalidraw.com](https://excalid
 
 This code is for teaching only. Do not use it to protect real data.
 
-The schemes, theorems and attacks are from the paper, and we claim no new results. We used an AI assistant to write the demo and draft the boards.
+The schemes, theorems and attacks are from the paper, and we claim no new results.
